@@ -1,52 +1,65 @@
 Welcome to the Blass2000 wiki!
-## Sidebar
 
-- [Page 1](./Page-1)
-
-- [Page 2](./Page-2)
+- [Project Management Methods](./Page-1)
+- [Java Methods](./Page-2)
+- [Page 3](./Page-3)
 - [Page 3](./Page-3)
 
-## Page 1 Content
+## Project Management Methods Content
+Software development methodology
+Agile
+ 1. > Agile is a software development methodology that emphasizes collaboration customer feedback
+ 2. > Iterative development
+ 3. > Its core principles include customer satisfaction through continuous delivery
+ 4. > Welcoming changing requirements
+ 5. > Delivering working software frequently while fostering collaboration between developers and business stakeholders.
+Scrum
+Scrum is an Agile framework that includes
 
+***
+key roles roles
+
+Scrum Master
+Product Owner
+Development Team
+Key ceremonies include
+
+Sprint Planning
+Daily Standup (Scrum)
+Sprint Review
+Sprint Retrospective
+Artifacts
+
+Product Backlog
+Sprint Backlog
+Increment
 This is the content for Page 1.
 
-Learn more about PostgresSQL (free resources)
-[Offical documentation](https://www.postgresql.org/docs/9.4/index.html)
-[PgExercises](https://pgexercises.com/)
-[PostgresSQL Tutorial Dot Com](https://www.postgresqltutorial.com/)
-[This Youtube Course With Advanced Stuff and a Guy Who Loves Star Wars](https://www.youtube.com/playlist?list=PL1XF9qjV8kH12PTd1WfsKeUQU6e83ldfc)
-[Coursera](https://www.coursera.org/specializations/postgresql-for-everybody#courses_)
-[Mode.com](https://mode.com/sql-tutorial/)
-[UTHealth Free Linked In Learning Courses](https://med.uth.edu/blog/2020/03/24/uthealth-launches-linkedin-learning/)
-Just reading tutorials doesn't do you a whole lot of good. Type stuff out.
+## Healthcare Databases - Larges in the World 
 
-PostgresSQL Quirks
-PostgresSQL is a very powerful SQL dialect, but you have to know a few things. If you write a query you might write elsewhere and it's going slow and you blame PostgresSQL, you are probably doing something wrong. And it's not your fault!
-
-Analyze / Vacuuming
-When you make a table in PostgresSQL, in order to use it efficiently, you need to give the table statistics so it knows what's going on when it joins to another table. You may be joining or searching billions of rows. You cannot expect it to run fast if the database doesn't know what's going on. To do this, we use vacuum and analyze. Say you make a table (don't worry about the distributed by clause, we'll get to that):
-
-create table dev.my_super_big_table as
-select uth_member_id, uth_claim_id
-  from datawarehouse.claim_detail
-  where data_source = 'mdcd'
-  distributed by (uth_member_id);
-There are a lot of rows here! Before you start using the table, analyze the table:
-
-analyze dev.my_super_big_table;
-This should run pretty fast. Now, the database knows who is where and can perform joins or any other operations faster. If you make updates to a table, such as (you don't actually have to do this query):
-
-update dev.my_super_big_table
-   set uth_member_id = 11111
- where uth_member_id between 2222 and 3333;
-You need to vacuum the table. You can read about vacuuming here. But, in short, vacuum tells the table to clean up any changes and figure out what's going on.
-
-vacuum analyze dev.my_super_big_table;
-If a table is running REALLY slow when you
-
-select * from dev.blah;
-you may need to vacuum it.
-
-## Page 2 Content
+Database | Description | # of records | # of concepts
+-- | -- | -- | --
+1 | IBM MarketScan Commercial Database (CCAE) | US commercial claims patients (0-65 years old) | 2,6 billion | 16,3 thousand
+2 | IBM MarketScan Multi-State Medicaid Database (MDCD) | Medicaid enrollees from multiple states | 1,3 billion | 16 thousand
+3 | IBM MarketScan Medicare Supplemental Database (MDCR) | Medicare supplemental coverage through privately insured, fee-for-service, point-of-service, or capitated health plans | 523 million | 15,6 thousand
+4 | Optum De-Identified Clinformatics Data-Mart-Database— Socio-Economic Status (SES) | Primarily representative of US commercial claims patients with socio-economic status information | 3 billion | 16,5 thousand
+5 | Optum De-Identified Clinformatics Data-Mart-Database—Date of Death (DOD) | Primarily representative of US commercial claims patients with full death record | 25 billion | 16,5 thousand
+6 | Optum De-identified Electronic Health Record Dataset (PANTHER) | Aggregated EHR repository from US health systems (Humedica’s EHR) | 956 million | 52,9 thousand
+7 | Premier Healthcare Database (PREMIER) | Hospital charge data from the hospitals across the US | 36 million | 16,2 thousand
+8 | The Healthcare Cost and Utilization ProjectNationwide Inpatient Sample (HCUP) | US hospital care data (inpatient stays, ambulatory surgery and services visits, and emergency department encounters.) | 1,6 billion | 9,6 thousand
+9 | IQVIA Longitudinal Patient Data (LPD)Australia | Longitudinal patient data from electronic health records from primary and secondary from Australian physician practices | 7,5 million | 3,5 thousand
+10 | IQVIA Disease Analyzer (DA) Germany | Electronic health records data from German practices (mostly primary care practices). | 339 million | 6,7 thousand
+11 | IQVIA Disease Analyzer (DA) France | Electronic health records data from French practices (mostly primary care practices). | 16,6 million | 3,4 thousand
+12 | Japan Medical Data Center database (JMDC) | Data from 60 society-managed health insurance plans covering workers aged 18 to 65 and their dependents in Japan | 101 thousand | 5,5 thousand
+13 | IQVIA US LRxDx Open Claims (Open Claims) | Anonymized, pre-adjudicated claims collected from US office based physicians and specialists | 6,2 billion | 16,6 thousand
+14 | IQVIA US Hospital Charge Data Master (CDM) | Anonymized hospital charge detail masters (CDM) collected from short-term, acute-care and non-federal hospitals | 5 billion | 16,2 thousand
+15 | IQVIA US Ambulatory EMR (AmbEMR) | EMR data from US primary care (40%) and speciality practices (60%) | 1,2 billion | 49,6 thousand
+16 | Stanford Medicine Research Data Repository (STaRR) | EHR data derived from outpatient and inpatient visits Stanford Hospital and Clinics | 545 thousand | 9 thousand
+17 | Korea National Health Insurance Service / National Sample Cohort (NHIS/NSC Korea) | National administrative claims database covering the South Korea population (2% population sample cohort from 2002 – 2013 | 5,4 billion | 6,8 thousand
+18 | Medical Information Mart for Intensive Care III (MIMIC3) | Electronic health records data associated with ~60,000 intensive care unit admission | 292 million | 0.8 thousand
+19 | Ajou University Database (Ajou) | Korean tertiary teaching hospital electronic health record data | 30,9 million | 6,3 thousand
+20 | Tufts Medical Center Database (Tufts) | Mixed EMR data including hospital data, state death records, tumor registry and primary and specialty practices | 124,4 million | 19 thousand
+21 | Australian Electronic practice based research network (AU-ePBRN) | Electronic health records data from primary care practices in Australia | 766 million | 2,8 thousand
+22 | Columbia University Medical Center Database (CUMC) | EHR data consisting of over 5 million patients from the New York-Presbyterian hospital and affiliated academic physician practice | 5,4 billion | 16 thousand
 
 Monkey 
