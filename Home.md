@@ -1,10 +1,9 @@
 Welcome to the Blass2000 wiki!
 
-## Sidebar
 - [Introduction](./Introduction)
-- [Project Management](./Project Management)
-- [Healthcare Samples](./Healthcare Samples)
-- [Code Samples](./Code Samples)
+- [Project Management](./ProjectManagement)
+- [Healthcare Samples](./HealthcareSamples)
+- [Code Samples](./CodeSamples)
 
 ## Introduction
 
