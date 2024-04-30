@@ -1,11 +1,15 @@
 Welcome to the Blass2000 wiki!
 
-- [Project Management Methods](./Page-1)
-- [Java Methods](./Page-2)
-- [Healthcare IT Topics](./Page-3)
-- [Premium Samples](./Page-3)
+## Sidebar
+- [Introduction](./Introduction)
+- [Project Management](./Project Management)
+- [Healthcare Samples](./Healthcare Samples)
+- [Code Samples](./Code Samples)
 
-## Project Management Methods Content
+## Introduction
+
+## Project Management
+
 Software development methodology
 ### Agile
  1. Agile is a software development methodology that emphasizes collaboration customer feedback
@@ -27,8 +31,9 @@ Scrum is an Agile framework that includes these key roles roles
 Product Backlog
 Sprint Backlog
 
-## Healthcare Databases - Larges in the World 
+## Healthcare Samples 
 
+### Largest Healthcare databases
 Database | Description | # of records | # of concepts
 -- | -- | -- | --
 1 | IBM MarketScan Commercial Database (CCAE) | US commercial claims patients (0-65 years old) | 2,6 billion | 16,3 thousand
