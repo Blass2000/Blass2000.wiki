@@ -7,22 +7,19 @@ Welcome to the Blass2000 wiki!
 
 ## Project Management Methods Content
 Software development methodology
-Agile
+*Agile
  1. > Agile is a software development methodology that emphasizes collaboration customer feedback
  2. > Iterative development
  3. > Its core principles include customer satisfaction through continuous delivery
  4. > Welcoming changing requirements
  5. > Delivering working software frequently while fostering collaboration between developers and business stakeholders.
-Scrum
-Scrum is an Agile framework that includes
+*Scrum
+Scrum is an Agile framework that includes these key roles roles
 
-***
-key roles roles
-
-Scrum Master
-Product Owner
-Development Team
-Key ceremonies include
+1. Scrum Master
+2. Product Owner
+3. Development Team
+4. Key ceremonies include
 
 Sprint Planning
 Daily Standup (Scrum)
@@ -61,5 +58,3 @@ Database | Description | # of records | # of concepts
 20 | Tufts Medical Center Database (Tufts) | Mixed EMR data including hospital data, state death records, tumor registry and primary and specialty practices | 124,4 million | 19 thousand
 21 | Australian Electronic practice based research network (AU-ePBRN) | Electronic health records data from primary care practices in Australia | 766 million | 2,8 thousand
 22 | Columbia University Medical Center Database (CUMC) | EHR data consisting of over 5 million patients from the New York-Presbyterian hospital and affiliated academic physician practice | 5,4 billion | 16 thousand
-
-Monkey 
