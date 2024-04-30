@@ -2,35 +2,30 @@ Welcome to the Blass2000 wiki!
 
 - [Project Management Methods](./Page-1)
 - [Java Methods](./Page-2)
-- [Page 3](./Page-3)
-- [Page 3](./Page-3)
+- [Healthcare IT Topics](./Page-3)
+- [Premium Samples](./Page-3)
 
 ## Project Management Methods Content
 Software development methodology
-*Agile
- 1. > Agile is a software development methodology that emphasizes collaboration customer feedback
- 2. > Iterative development
- 3. > Its core principles include customer satisfaction through continuous delivery
- 4. > Welcoming changing requirements
- 5. > Delivering working software frequently while fostering collaboration between developers and business stakeholders.
-*Scrum
+### Agile
+ 1. Agile is a software development methodology that emphasizes collaboration customer feedback
+ 2. Iterative development
+ 3. Its core principles include customer satisfaction through continuous delivery
+ 4. Welcoming changing requirements
+ 5. Delivering working software frequently while fostering collaboration between developers and business stakeholders.
+### Scrum
 Scrum is an Agile framework that includes these key roles roles
-
-1. Scrum Master
-2. Product Owner
-3. Development Team
-4. Key ceremonies include
-
-Sprint Planning
-Daily Standup (Scrum)
-Sprint Review
-Sprint Retrospective
-Artifacts
-
+ 1. Scrum Master
+ 2. Product Owner
+ 3. Development Team
+### Ceremonies include
+1. Sprint Planning
+2. Daily Standup (Scrum)
+3. Sprint Review
+4. Sprint Retrospective
+### Artifacts
 Product Backlog
 Sprint Backlog
-Increment
-This is the content for Page 1.
 
 ## Healthcare Databases - Larges in the World 
 
