@@ -2,6 +2,7 @@
 
 - [Introduction](./Introduction)
 - [Project Management](./ProjectManagement)
+- [Project/ Product Management: Agile Tip Sheet](./AgileManagementTips)
 - [Healthcare Samples](./HealthcareSamples)
 - [Code Samples](./CodeSamples)
 
