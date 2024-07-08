@@ -1,4 +1,4 @@
-Welcome to the Blass2000 wiki!
+**Welcome to the Blass2000 wiki!**
 
 - [Introduction](./Introduction)
 - [Project Management](./ProjectManagement)
