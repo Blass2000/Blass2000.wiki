@@ -36,7 +36,7 @@ They formulated the Agile Manifesto, a set of 4 values and 12 principles that em
 1. Regular adaptation to changing circumstances.
 
 ### One Source for Agile
-The Agile Manifesto itself is considered the foundational document and single source of truth for Agile methodologies. It encapsulates the core philosophy and guiding principles of Agile practices. For official and comprehensive information, the Agile Manifesto can be accessed at its dedicated website: [AgileManifesto.org](https://www.agilemanifesto.org/).
+The Agile Manifesto itself is considered the foundational document and single source of truth for Agile methodologies. It encapsulates the core philosophy and guiding principles of Agile practices. For official and comprehensive information, the Agile Manifesto can be accessed at its dedicated website: [https://agilemanifesto.org/](https://www.agilemanifesto.org/). https://agilemanifesto.org/
 
 ### Evolution and Adoption
 Since the Agile Manifesto, various frameworks and methodologies have evolved under the Agile umbrella, including Scrum, Kanban, Extreme Programming (XP), Lean Software Development, and the Scaled Agile Framework (SAFe). Each framework offers specific practices and structures to implement Agile principles effectively in different contexts, from small teams to large enterprises.
