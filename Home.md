@@ -2,8 +2,8 @@
 
 - [Introduction](./Introduction)
 - [Project Management Overview](./ProjectManagement)
-- [Project Management: Agile](./AgileManagementTips)
-- [Product Management](./Product Management)
+- [Project Management:Agile](./AgileManagementTips)
+- [Product Management](./ProductManagement)
 - [Code Samples](./CodeSamples)
 
 ## Introduction
