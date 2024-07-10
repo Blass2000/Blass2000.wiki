@@ -1,4 +1,4 @@
-**Project/Product Managers- Critical to your continued success to Agile management- - do not forget these important items. These are the basic items that will drive your Agile success- **
+Project/Product Managers- Critical to your continued success to Agile management- - do not forget these important items. These are the basic items that will drive your Agile success
 
 # Origins of Agile
 Agile methodologies emerged in the 1990s as a response to the limitations and challenges posed by traditional waterfall project management approaches. Waterfall methodologies often involved extensive upfront planning, rigid sequential phases, and inflexible change management, which could lead to delayed deliveries and a mismatch between customer needs and the final product.
