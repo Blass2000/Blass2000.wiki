@@ -1,9 +1,9 @@
 **Welcome to the Blass2000 wiki!**
 
 - [Introduction](./Introduction)
-- [Project Management](./ProjectManagement)
-- [Project/ Product Management: Agile Tip Sheet](./AgileManagementTips)
-- [Healthcare Samples](./HealthcareSamples)
+- [Project Management Overview](./ProjectManagement)
+- [Project Management: Agile](./AgileManagementTips)
+- [Product Management](./Product Management)
 - [Code Samples](./CodeSamples)
 
 ## Introduction
