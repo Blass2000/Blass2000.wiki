@@ -23,5 +23,5 @@ Distributed systems are ubiquitous in our daily lives. Examples include large we
 
 In this post, we’ll explore the benefits and challenges of distributed systems. We will also discuss common approaches and techniques used to address these challenges and ensure the reliable operation of distributed systems.
 
-![image](https://github.com/Blass2000/Blass2000/assets/89789502/9c4d8e6d-c734-497e-a8aa-500fca574550)
+![image](https://github.com/Blass2000/Blass2000/assets/89789502/bb2ce58c-4c50-4dbf-a8ff-e4fcfc3118ad)
 
