@@ -1,3 +1,4 @@
+
 A distributed system is a collection of computers, also known as nodes, that collaborate to perform a specific task or provide a service.
 
 These nodes are physically separate and communicate with each other by passing messages over a network. Distributed systems can span geographical boundaries, enabling them to utilize resources from different locations.
