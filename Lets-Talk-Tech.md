@@ -29,5 +29,8 @@ Distributed systems have several characteristics that distinguish them from trad
 
 Distributed systems are ubiquitous in our daily lives. Examples include large web applications like Google Search, online banking systems, multiplayer games, etc. These systems leverage the power of multiple computers working together to provide a seamless and responsive user experience.
 
+![image](https://github.com/Blass2000/Blass2000/assets/89789502/4b607697-6ad4-409c-9d71-fa7a1f5449cc)
+
+
 
 
