@@ -2,7 +2,7 @@ Welcome to the Blass2000 wiki!
 Follow the links on the WIKI for general Project and Product Management updates from yours truly. 
 
 
-5 Signs of an Average Manager :
+# 5 Signs of an Average Leader :
 
 * 🔵 Focuses only on completing tasks.
 * 🔵 Communicates sporadically with the team.
@@ -10,7 +10,7 @@ Follow the links on the WIKI for general Project and Product Management updates 
 * 🔵 Manages time reactively.
 * 🔵 Relies heavily on established processes.
 
-5 Signs of a Great Manager:
+# 5 Signs of a Great Leader:
 
 * ✅ Inspires and motivates the team.
 * ✅ Knows the company’s goals and aligns projects accordingly.
