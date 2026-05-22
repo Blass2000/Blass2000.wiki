@@ -1,6 +1,5 @@
-Tools
 # Project Tools
-### My Super List 
+## My Super List 
 Experienced with enterprise-scale project governance, Agile delivery,
 portfolio management, DevOps coordination, and cloud transformation initiatives using:
 
