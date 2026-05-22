@@ -9,7 +9,7 @@ This has progressed over the years and comes giftwrapped with a way to reduce re
 | Jira | Agile project management, sprint tracking, backlog management | https://www.atlassian.com/software/jira |
 | Confluence | Documentation and knowledge management | https://www.atlassian.com/software/confluence |
 | Monday.com | Workflow and operational project tracking | https://monday.com |
-| Clarity PPM | Enterprise portfolio management, governance, budgeting | https://www.broadcom.com/products/software/project-portfolio-management/clarity |
+| Clarity PPM | Enterprise portfolio management, governance, budgeting | https://www.broadcom.com/products/software/value-stream-management/clarity |
 | Microsoft Project | Project scheduling and resource planning | https://www.microsoft.com/microsoft-365/project/project-management-software |
 | Smartsheet | Collaborative project management and automation | https://www.smartsheet.com |
 | Azure DevOps | Agile planning, repositories, CI/CD pipelines | https://azure.microsoft.com/products/devops |
