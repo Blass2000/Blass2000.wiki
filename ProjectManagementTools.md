@@ -9,10 +9,10 @@ portfolio management, DevOps coordination, and cloud transformation initiatives 
 | Tool | Purpose | Website |
 |------|------|------|
 | Jira | Agile project management, sprint tracking, backlog management | https://www.atlassian.com/software/jira |
-| Confluence | Documentation and knowledge management | https://www.atlassian.com/software/confluence |
+| Confluence | Documentation and knowledge management. Good standby and popular- aging :) | https://www.atlassian.com/software/confluence |
 | Monday.com | Workflow and operational project tracking | https://monday.com |
-| Clarity PPM | Enterprise portfolio management, governance, budgeting | https://www.broadcom.com/products/software/value-stream-management/clarity |
-| Microsoft Project | Project scheduling and resource planning | https://www.microsoft.com/microsoft-365/project/project-management-software |
+| Clarity PPM | Enterprise portfolio management, governance, budgeting. Super sharp and evolving.  | https://www.broadcom.com/products/software/value-stream-management/clarity |
+| Microsoft Project | Project scheduling and resource planning. Old but has AI improvements over the years. | https://www.microsoft.com/microsoft-365/project/project-management-software |
 | Smartsheet | Collaborative project management and automation | https://www.smartsheet.com |
 | Azure DevOps | Agile planning, repositories, CI/CD pipelines | https://azure.microsoft.com/products/devops |
 | ServiceNow | IT service management and workflow automation | https://www.servicenow.com |
