@@ -12,11 +12,11 @@ Follow the links on the WIKI for general Project and Product Management updates 
 
 # 5 Signs of a Great Leader:
 
-* ✅ Inspires and motivates the team.
-* ✅ Knows the company’s goals and aligns projects accordingly.
-* ✅ Understands and manages their own emotions and those of their team.
-* ✅ Invest in team development.
-* ✅ Cultivates a positive team culture.
+* Inspires and motivates the team.
+* Knows the company’s goals and aligns projects accordingly.
+* Understands and manages their own emotions and those of their team.
+* Invest in team development.
+* Cultivates a positive team culture.
 
 
 
